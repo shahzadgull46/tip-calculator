@@ -54,9 +54,9 @@ http://localhost:5173
 ---
 
 ## Live Deployment
+A live version of the Tip Calculator is deployed and available here:
 
-https://vercel-link.vercel.app
-
+ https://tip-calculator-gamma-azure.vercel.app
 ---
 
 ## Features
