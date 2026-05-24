@@ -1,7 +1,4 @@
 
-
-
-
 const Result = (props)=>{
  const {tipAmount,totalBill,perPerson,reset} =props
 return(
@@ -23,6 +20,7 @@ return(
           </div>
           <div className="mt-6">
             <button
+              aria-label="Reset calculator"
               className="bg-orange-400 p-2 w-full  rounded-lg font-bold cursor-pointer"
               onClick={() => reset()}
             >

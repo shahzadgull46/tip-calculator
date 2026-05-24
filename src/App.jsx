@@ -21,6 +21,7 @@ const perPerson = totalBill / people;
     setbillAmount("");
     settipPercentage("");
     setpeoples("");
+    seterror(false);
   };
   return (
     <div className="h-screen bg-slate-900 p-4 flex flex-col items-center justify-center space-y-4 ">
